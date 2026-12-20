@@ -1,0 +1,12 @@
+# Copyright (c) 2026 Husam Ebish. Part of ContextIndex.
+# Licensed under the ContextIndex Source Available License (CISAL) 1.1. See LICENSE.md.
+# SPDX-FileCopyrightText: 2026 Husam Ebish
+# SPDX-License-Identifier: LicenseRef-CISAL-1.1
+version = 1
+
+# The images and the license text cannot carry a header of their own.
+[[annotations]]
+path = ["img/**", "LICENSE.md"]
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 Husam Ebish"
+SPDX-License-Identifier = "LicenseRef-CISAL-1.1"
